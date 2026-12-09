@@ -1,20 +1,20 @@
 {
-  "name": "pygerrit2",
-  "package": "pygerrit2",
-  "version": "1.0.0",
-  "title": "مكتبة pygerrit2 — مكتبة pygerrit2 للغة APL للغة APL",
-  "description": "مكتبة pygerrit2 للغة APL. كلمات عربية للغة APL تلف حزمة pygerrit2.",
-  "entry": "pygerrit2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygerrit2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygerrit2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygerrit2"
+ "name": "pygerrit2",
+ "package": "pygerrit2",
+ "version": "1.0.0",
+ "title": "مكتبة pygerrit2 للغة APL",
+ "description": "مكتبة pygerrit2 للغة APL. كلمات عربية للغة APL تلف حزمة pygerrit2.",
+ "entry": "pygerrit2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygerrit2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygerrit2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygerrit2"
 }
