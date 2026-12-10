@@ -3,7 +3,7 @@
  "package": "pygerrit2",
  "version": "1.0.0",
  "title": "مكتبة pygerrit2 للغة APL",
- "description": "مكتبة pygerrit2 للغة APL. كلمات عربية للغة APL تلف حزمة pygerrit2.",
+ "description": "التعامل مع مراجعات Gerrit بأسماء عربية: المصادقة والرسائل والطلبات.",
  "entry": "pygerrit2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
